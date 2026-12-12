@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PAD MONITOR</string>
+    <string name="widget_label">PAD MONITOR 2×2</string>
+    <string name="widget_desc">电量环 · 内存 · 功率 · 电池健康</string>
+</resources>

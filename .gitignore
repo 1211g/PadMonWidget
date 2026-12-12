@@ -1,0 +1,27 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-local configuration
+local.properties
+
+# Signing keys — never commit these
+*.jks
+*.keystore
+*.p12
+*.pk8
+*.x509.pem
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS noise
+.DS_Store
+Thumbs.db

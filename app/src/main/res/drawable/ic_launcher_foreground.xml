@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 300° open energy ring, centered on the 66dp safe zone -->
+    <path
+        android:pathData="M 54 20 A 34 34 0 1 1 24.6 71"
+        android:strokeColor="#FF7DE3BE"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M 54 20 A 34 34 0 1 1 24.6 71"
+        android:strokeColor="#405FD6B0"
+        android:strokeWidth="12"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- lightning core -->
+    <path
+        android:pathData="M 58 32 L 42 57 L 52 57 L 48 76 L 66 49 L 55 49 Z"
+        android:fillColor="#FF7DE3BE" />
+    <!-- four calibration ticks -->
+    <path android:pathData="M 54 12 L 54 16" android:strokeColor="#6096AAC3" android:strokeWidth="2" />
+    <path android:pathData="M 96 54 L 92 54" android:strokeColor="#6096AAC3" android:strokeWidth="2" />
+    <path android:pathData="M 54 96 L 54 92" android:strokeColor="#6096AAC3" android:strokeWidth="2" />
+    <path android:pathData="M 12 54 L 16 54" android:strokeColor="#6096AAC3" android:strokeWidth="2" />
+</vector>

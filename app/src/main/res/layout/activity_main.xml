@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/activity_bg"
+    android:orientation="vertical"
+    android:padding="26dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PAD MONITOR"
+        android:textColor="#FFEAF1F8"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="桌面状态组件 · 视觉重构 v6.0"
+        android:textColor="#FF8B95A7"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="外观风格"
+        android:textColor="#FF9AA6B8"
+        android:textSize="13sp" />
+
+    <Spinner
+        android:id="@+id/spinner_theme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/spinner_bg"
+        android:popupBackground="#FF1E2836" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="刷新间隔"
+        android:textColor="#FF9AA6B8"
+        android:textSize="13sp" />
+
+    <Spinner
+        android:id="@+id/spinner_interval"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/spinner_bg"
+        android:popupBackground="#FF1E2836" />
+
+    <Button
+        android:id="@+id/btn_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="立即刷新桌面组件"
+        android:textColor="#FF102018"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:backgroundTint="#FF66DDA8" />
+
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:lineSpacingExtra="4dp"
+        android:text="读取中…"
+        android:textColor="#FFB3BDCC"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="26dp"
+        android:lineSpacingExtra="5dp"
+        android:text="桌面长按 → 小组件 → PAD MONITOR 2×2 拖入。首次使用请在 Magisk 里永久授予 Root；电池/功率/健康度需要 Root，内存无需 Root。建议把本 App 加入自启动与电池不优化白名单。"
+        android:textColor="#FF6F7B8E"
+        android:textSize="13sp" />
+</LinearLayout>
